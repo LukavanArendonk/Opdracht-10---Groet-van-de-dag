@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Begroeting</title>
+</head>
+<body>
+
+    <h1 id="mijnTitel">Kies een groet</h1>
+
+    <button onclick="groet_ochtend()">Goedemorgen</button>
+    <button onclick="groet_middag()">Goedemiddag</button>
+    <button onclick="groet_avond()">Goedenavond</button>
+
+    <script>
+        function groet_ochtend() {
+            document.getElementById("mijnTitel").innerHTML = "Goedemorgen!";
+            document.body.style.backgroundColor = "lightyellow";
+            document.body.style.color = "black";        // reset tekstkleur
+        }
+
+        function groet_middag() {
+            document.getElementById("mijnTitel").innerHTML = "Goedemiddag!";
+            document.body.style.backgroundColor = "lightsalmon";   // lichtoranje
+            document.body.style.color = "black";        // reset tekstkleur
+        }
+
+        function groet_avond() {
+            document.getElementById("mijnTitel").innerHTML = "Goedenavond!";
+            document.body.style.backgroundColor = "darkblue";
+            document.body.style.color = "white";        // lichte tekst
+        }
+    </script>
+
+</body>
+</html>
